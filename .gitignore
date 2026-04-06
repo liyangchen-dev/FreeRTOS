@@ -1,0 +1,49 @@
+# =============================
+# STM32 + Keil MDK + FreeRTOS
+# =============================
+
+# ---- Keil user/local files ----
+*.uvguix.*
+*.uvoptx
+*.uvmpw
+*.bak
+*.dep
+*.crf
+*.d
+*.iex
+*.lnp
+*.htm
+*.build_log.htm
+
+# ---- Keil build outputs ----
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.o
+*.obj
+
+# ---- Keil intermediate byproducts ----
+*.sct
+*.lib
+*.pdb
+*.idb
+*.ilk
+*.log
+*.lock
+
+# ---- Event Recorder / debug configs generated locally ----
+*.scvd
+*.dbgconf
+
+# ---- Optional local IDE/editor files ----
+.vscode/
+**/MDK-ARM/.vscode/
+.idea/
+*.code-workspace
+
+# ---- OS noise ----
+.DS_Store
+Thumbs.db
